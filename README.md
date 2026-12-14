@@ -79,7 +79,7 @@ python -m nadi9_agent.cli correction-demo --input sample_run/input/demo_pack.jso
 ```
 
 ## Main outputs
-
+  
 After a run, the system produces:
 
 - `subtitles.srt` — subtitle output
