@@ -6,7 +6,7 @@ This project is my implementation of the Nadi-9 AI Engineering challenge. The go
 
 I deliberately did not treat this as a normal translation task. A language model can easily produce a sentence that *sounds* correct even when there is no evidence behind it. My approach was therefore to make the system check the available evidence first and be comfortable asking for human review when the evidence is not strong enough.
 
-> **Important:** The uploaded assignment brief describes the real Nadi-9 evidence pack, but it does not include that evidence pack itself. The included `sample_run` is therefore a clearly labelled synthetic engineering demo. It is used to show how the system handles conflicts, unsupported information, corrections and unsafe instructions; it is not presented as real Nadi-9 knowledge.
+> Important: The uploaded assignment brief describes the real Nadi-9 evidence pack, but it does not include that evidence pack itself. The included `sample_run` is therefore a clearly labelled synthetic engineering demo. It is used to show how the system handles conflicts, unsupported information, corrections and unsafe instructions; it is not presented as real Nadi-9 knowledge.
 
 ## What I built
 
